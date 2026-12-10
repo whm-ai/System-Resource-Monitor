@@ -79,7 +79,7 @@ Data collection (`monitor.py`) is separated from the interface (`gui.py`), so ea
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/system-resource-monitor.git
+git clone https://github.com/whm-ai/System-Resource-Monitor.git
 cd system-resource-monitor
 pip install -r requirements.txt
 ```
@@ -104,12 +104,3 @@ python main.py
 - [Python](https://www.python.org/)
 - [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter)
 - [psutil](https://github.com/giampaolo/psutil)
-
-## Author
-
-**Rakan**  
-AI student, University of Bisha
-
-## License
-
-This project is licensed under the MIT License.
